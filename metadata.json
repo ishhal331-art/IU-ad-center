@@ -1,0 +1,7 @@
+{
+  "name": "IU",
+  "description": "IU Earning App Pakistan - #1 Online Earning Portal in Pakistan. Watch Ads, complete wizarding offerwalls, daily PKR cash rewards with instant JazzCash, Easypaisa & Bank withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
